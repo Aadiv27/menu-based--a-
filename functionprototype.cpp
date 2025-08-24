@@ -1,0 +1,21 @@
+#include<iostream>
+using namespace std;
+
+//functioin prototype
+//type function name(arguments);
+int sum(int a, int b);
+
+int main(){
+
+    int num1, num2;
+    cout<<"enter the first number"<<endl;
+    cin>>num1;
+    cout<<"enter the second number"<<endl;
+    cin>>num2;
+    cout<<"enter sum is "<<sum(num1,num2);
+    return 0;
+}
+ int sum (int a, int b){
+    int c= a+b;
+    return c;
+ }

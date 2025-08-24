@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+
+ int factorialN (int n){
+   int fact =1;
+   int i=1;
+    for (i=1; i<=n; i++){
+    fact *=i;
+    }
+     return fact;
+ }
+   int main(){
+   cout<<factorialN(4);
+   return 0;
+   }
